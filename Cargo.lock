@@ -3534,7 +3534,7 @@ dependencies = [
  "thiserror 2.0.21",
  "tokio",
  "x509-parser 0.18.1",
- "yasna 0.6.0",
+ "yasna 0.7.0",
 ]
 
 [[package]]
@@ -7660,9 +7660,9 @@ dependencies = [
 
 [[package]]
 name = "yasna"
-version = "0.6.0"
+version = "0.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b5f6765e852b9b4dc8e2a76843e4d64d1cea8e79bcde0b6901aea8e7c7f08282"
+checksum = "35f2a60f1bec619f5ae4f2f70e076b8c68953c938d0ecdf2b84128fa65599001"
 
 [[package]]
 name = "yoke"
